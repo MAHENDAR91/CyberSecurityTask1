@@ -1,0 +1,65 @@
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-08-04 06:32 EDT
+Nmap scan report for 192.168.0.1
+Host is up (0.0046s latency).
+Not shown: 994 closed tcp ports (reset)
+PORT     STATE    SERVICE
+21/tcp   open     ftp
+23/tcp   filtered telnet
+80/tcp   open     http
+139/tcp  open     netbios-ssn
+445/tcp  open     microsoft-ds
+1900/tcp open     upnp
+MAC Address: B0:95:75:89:13:6F (TP-Link Technologies)
+
+Nmap scan report for 192.168.0.101
+Host is up (0.0049s latency).
+All 1000 scanned ports on 192.168.0.101 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 9C:53:22:77:1E:7D (TP-Link Limited)
+
+Nmap scan report for 192.168.0.103
+Host is up (0.015s latency).
+Not shown: 953 closed tcp ports (reset), 45 filtered tcp ports (no-response)
+PORT      STATE SERVICE
+49152/tcp open  unknown
+62078/tcp open  iphone-sync
+MAC Address: 0E:E7:FB:6D:C3:1B (Unknown)
+
+Nmap scan report for 192.168.0.105
+Host is up (0.00081s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+3306/tcp open  mysql
+MAC Address: A8:7E:EA:D8:32:7C (Intel Corporate)
+
+Nmap scan report for 192.168.0.107
+Host is up (0.010s latency).
+All 1000 scanned ports on 192.168.0.107 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: 2E:15:DB:DC:57:5A (Unknown)
+
+Nmap scan report for 192.168.0.112
+Host is up.
+All 1000 scanned ports on 192.168.0.112 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: EC:8E:77:42:D0:FB (Unknown)
+
+Nmap scan report for 192.168.0.118
+Host is up (0.086s latency).
+All 1000 scanned ports on 192.168.0.118 are in ignored states.
+Not shown: 1000 filtered tcp ports (no-response)
+MAC Address: 30:05:05:A7:6D:E5 (Intel Corporate)
+
+Nmap scan report for 192.168.0.125
+Host is up (0.063s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+3306/tcp open  mysql
+MAC Address: 28:2E:89:DE:E9:F7 (Unknown)
+
+Nmap scan report for 192.168.0.130
+Host is up (0.000011s latency).
+All 1000 scanned ports on 192.168.0.130 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+Nmap done: 256 IP addresses (9 hosts up) scanned in 154.25 seconds
